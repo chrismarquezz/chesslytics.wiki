@@ -6,6 +6,8 @@ jdob: ✅
 
 # 11/14
 
+This past week, I created the game review feature where the user inputs a PGN and can analyze the game on the board. I'm using the Stockfish chess engine for analysis and running it on my backend server. I plan on adding a more in-depth move-by-move analysis and enhancing the UI. For the stats and games page, I want to find ways to improve them and bring them to the level of the game review feature, so I will be working on that. And also figuring out another name for the project lol.
+
 # 11/21
 
 # 11/28
