@@ -10,6 +10,8 @@ This past week, I created the game review feature where the user inputs a PGN an
 
 # 11/21
 
+I have improved the game review feature a ton. Instead of displaying profile stats, I'm now allowing the user to put in their username, and then it fetches their 20 most recent games. They can choose to load more but it defaults to 20. Then, of those x number of games, there is an analyze button next to each one that when clicked brings the user to the game review page where their game is reviewed and analyzed. I improved the use of the Stockfish API so now the engine updates in real-time, and it also shows the top 3 possible moves in each position instead of 1. I also added classifications for moves, so there is now a card that tells the user how good the move was with different classifications (best, blunder, inaccuracy, book, etc). I'm using the Lichess API to fetch book moves and comparing it with the current PGN being constructed to check if a move is still "in book". For the other types of moves, I just check how much the evaluation has changed in order to classify a move. For example, if a move barely changes the evaluation, then it is probably the best move. If the evaluation has a drastic change in value, then that move was probably a blunder. This algorithm still needs some work but it is in a good spot right now. I'm also adding an explore page where the user is given a clean, empty board and can make moves on their own and have the position evaluated in real time, so they don't necessarily have to review an already-existing game and can just set up positions on their own.
+
 # 11/28
 
 _Thanksgiving Break no status needed_
